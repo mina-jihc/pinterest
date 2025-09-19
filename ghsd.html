@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pinterest Grid</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: white;
+        position: relative;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 15px;
+        padding: 20px;
+      }
+
+      .grid-item img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+      }
+      .grid-item:hover {
+        opacity: 0.5;
+      }
+      .top {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        position: fixed;
+      }
+      .left {
+        display: flex;
+        flex-direction: column;
+        justify-self: start;
+        position: fixed;
+      }
+      .left img {
+        width: 30px;
+        height: 30px;
+      }
+      .left button {
+        border: none;
+        background-color: white;
+        cursor: pointer;
+        display: fixed;
+      }
+      input {
+        width: 90%;
+      }
+      .container img {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+    <div class="top">
+      <input type="text" placeholder="Search" />
+      <img
+        style="width: 30px; height: 30px; border-radius: 50%"
+        src="catfire.jpeg"
+      />
+      <button style="border: none; background-color: white; cursor: pointer">
+        <img style="width: 20px; height: 20px" src="down-arrow.png" />
+      </button>
+    </div>
+    <div class="left">
+      <button>
+        <img src="pinterest.png" />
+      </button>
+      <button>
+        <img src="second.png" />
+      </button>
+      <button>
+        <img src="third.png" />
+      </button>
+      <button>
+        <img src="fourth.png" />
+      </button>
+      <button>
+        <img src="bell.png" />
+      </button>
+      <button>
+        <img src="chat.png" />
+      </button>
+      <button>
+        <img src="settings.png" />
+      </button>
+    </div>
+    <main class="container">
+      <div class="grid-item"><img src="code.jpeg" alt="Image 1" /></div>
+      <div class="grid-item"><img src="coffee.jpeg" alt="Image 2" /></div>
+      <div class="grid-item">
+        <img src="fotos astetics.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="Daisy Crown.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="go.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="heart.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="keyboard.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="catfire.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="figma.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="h&m.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="art.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="Mofusand Cats.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="ielts.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="book.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="nature.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="books.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="newyork.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="youdidit.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="yourstyle.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="wallpaper.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="pinkwhite.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="phrase.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="lips.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="tufli.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="italy.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img src="много нейросетей.jpeg" alt="Image 3" />
+      </div>
+      <div class="grid-item">
+        <img
+          src="Эффективные способы изучения английского языка с нуля.jpeg"
+          alt="Image 3"
+        />
+      </div>
+    </main>
+  </body>
+</html>

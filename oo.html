@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinterest</title>
+  </head>
+  <body>
+    <style>
+      body {
+        display: grid;
+        place-content: center;
+      }
+      .top {
+      }
+      .left {
+        display: fixed;
+      }
+      .left img {
+        width: 25px;
+        height: 25px;
+        background-color: white;
+      }
+      .left button {
+        cursor: pointer;
+        border: none;
+        background-color: white;
+      }
+      .container {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 10px;
+        width: 1200px;
+        height: 1500px;
+        display: grid;
+      }
+      .img1 {
+        grid-column: 1/3;
+        grid-row: 1/4;
+        display: grid;
+        overflow: hidden;
+      }
+      .img1 img {
+        width: 350px;
+        height: 350px;
+      }
+      .img2 {
+        grid-column: 3/6;
+        grid-row: 1/3;
+        display: grid;
+      }
+      .img2 img {
+        width: 350px;
+        height: 340px;
+      }
+      .img3 {
+        grid-column: 6/9;
+        grid-row: 1/4;
+        display: grid;
+      }
+      .img3 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img4 {
+        grid-column: 9/12;
+        grid-row: 1/2;
+        display: grid;
+      }
+      .img4 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img5 {
+        grid-column: 1/3;
+        grid-row: 4/7;
+        display: grid;
+      }
+      .img5 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img6 {
+        grid-column: 3/6;
+        grid-row: 4/8;
+        display: grid;
+      }
+      .img6 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img7 {
+        grid-column: 6/9;
+        grid-row: 4/7;
+      }
+      .img7 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img8 {
+        grid-column: 9/12;
+        grid-row: 2/5;
+      }
+      .img8 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img9 {
+        grid-column: 1/3;
+        grid-row: 7/10;
+      }
+      .img9 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img10 {
+        grid-column: 3/6;
+        grid-row: 8/11;
+      }
+      .img10 img {
+        width: 100%;
+        height: 100%;
+      }
+      .img11 {
+        grid-column: 6/9;
+        grid-row: 7/9;
+      }
+      .img12 {
+        grid-column: 9/12;
+        grid-row: 5/8;
+      }
+      .img13 {
+        grid-column: 1/3;
+        grid-row: 10/13;
+      }
+      .img14 {
+        grid-column: 3/6;
+        grid-row: 11/13;
+      }
+      .img15 {
+        grid-column: 6/9;
+        grid-row: 9/11;
+      }
+      .img16 {
+        grid-column: 9/12;
+        grid-row: 8/10;
+      }
+      /*.img17 {
+        grid-column: 1/3;
+        grid-row: ;
+      }
+      .img18 {
+        grid-column: 3/6;
+        grid-row: ;
+      }*/
+      .img19 {
+        grid-column: 6/9;
+        grid-row: 11/13;
+      }
+      .img20 {
+        grid-column: 9/12;
+        grid-row: 10/13;
+      }
+      /*.img21 {
+        grid-column: 1/3;
+        grid-row: ;
+      }
+      .img22 {
+        grid-column: 3/6;
+        grid-row: ;
+      }
+      .img23 {
+        grid-column: 6/9;
+        grid-row: ;
+      }
+      .img24 {
+        grid-column: 9/12;
+        grid-row: ;
+      }
+      .img25 {
+        grid-column: 1/3;
+        grid-row: ;
+      }
+      .img26 {
+        grid-column: 3/6;
+        grid-row: ;
+      }
+      .img27 {
+        grid-column: 6/9;
+        grid-row: ;
+      }
+      .img28 {
+        grid-column: 9/12;
+        grid-row: ;
+      }*/
+    </style>
+    <div class="top">
+      <input type="text" placeholder="Search" />
+      <img
+        style="width: 30px; height: 30px; border-radius: 50%"
+        src="catfire.jpeg"
+      />
+      <button style="border: none; background-color: white; cursor: pointer">
+        <img style="width: 20px; height: 20px" src="down-arrow.png" />
+      </button>
+    </div>
+    <div class="left">
+      <button>
+        <img src="pinterest.png" />
+      </button>
+      <button>
+        <img src="second.png" />
+      </button>
+      <button>
+        <img src="third.png" />
+      </button>
+      <button>
+        <img src="fourth.png" />
+      </button>
+      <button>
+        <img src="bell.png" />
+      </button>
+      <button>
+        <img src="chat.png" />
+      </button>
+      <button>
+        <img src="settings.png" />
+      </button>
+    </div>
+    <div class="container">
+      <div class="img1">
+        <img src="coffee.jpeg" />
+      </div>
+      <div class="img2">
+        <img src="clouds.jpeg" />
+      </div>
+      <div class="img3">
+        <img src="catfire.jpeg" />
+      </div>
+      <div class="img4">
+        <img src="code.jpeg" />
+      </div>
+      <div class="img5">
+        <img src="coffee.jpeg" />
+      </div>
+      <div class="img6">
+        <img src="croissant.jpeg" />
+      </div>
+      <div class="img7">
+        <img src="coffees.jpeg" />
+      </div>
+      <div class="img8">
+        <img src="Daisy Crown.jpeg" />
+      </div>
+      <div class="img9">
+        <img src="figma.jpeg" />
+      </div>
+      <div class="img10">
+        <img src="fotos astetics.jpeg" />
+      </div>
+      <div class="img11">
+        <img src="go.jpeg" />
+      </div>
+      <div class="img12">
+        <img src="h&m.jpeg" />
+      </div>
+      <div class="img13">
+        <img src="heart.jpeg" />
+      </div>
+      <div class="img14">
+        <img src="ielts.jpeg" />
+      </div>
+      <div class="img15">
+        <img src="italy.jpeg" />
+      </div>
+      <div class="img16">
+        <img src="keyboard.jpeg" />
+      </div>
+      <div class="img17">
+        <img src="lips.jpeg" />
+      </div>
+      <div class="img18">
+        <img src="Mofusand Cats.jpeg" />
+      </div>
+      <div class="img19">
+        <img src="nature.jpeg" />
+      </div>
+      <div class="img21">
+        <img src="newyork.jpeg" />
+      </div>
+      <div class="img22">
+        <img src="phrase.jpeg" />
+      </div>
+      <div class="img23">
+        <img src="pinkwhite.jpeg" />
+      </div>
+      <div class="img24">
+        <img src="wallpaper.jpeg" />
+      </div>
+      <div class="img25">
+        <img src="youdidit.jpeg" />
+      </div>
+      <div class="img26">
+        <img src="yourstyle.jpeg" />
+      </div>
+      <div class="img27">
+        <img src="много нейросетей.jpeg" />
+      </div>
+      <div class="img28">
+        <img src="Эффективные способы изучения английского языка с нуля.jpeg" />
+      </div>
+    </div>
+  </body>
+</html>

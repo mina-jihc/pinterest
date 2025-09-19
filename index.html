@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .left {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px;
+        position: fixed;
+        height: 100vh;
+        border-right: 1px solid rgb(228, 228, 228);
+      }
+      fieldset {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        position: fixed;
+        height: 100vh;
+      }
+      .profile {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-left: 1365px;
+      }
+      .container {
+        display: grid;
+        grid-template-columns: repeat(20, 1fr);
+        grid-template-rows: repeat(18, 1fr);
+        width: 1350px;
+        height: 1500px;
+        margin-left: 90px;
+        margin-top: 20px;
+        gap: 20px;
+      }
+      .box1 {
+        background-color: antiquewhite;
+        grid-column: 1/5;
+        grid-row: 1/8;
+        border-radius: 20px;
+        position: relative;
+        z-index: 0;
+      }
+      .box2 {
+        background-color: rgb(222, 250, 215);
+        grid-column: 5/10;
+        grid-row: 1/4;
+        border-radius: 20px;
+      }
+      .box3 {
+        background-color: rgb(191, 193, 253);
+        grid-column: 10/13;
+        grid-row: 1/4;
+        border-radius: 20px;
+      }
+      .box4 {
+        background-color: rgb(194, 248, 161);
+        grid-column: 13/17;
+        grid-row: 1/6;
+        border-radius: 20px;
+      }
+      .box5 {
+        background-color: rgb(229, 248, 161);
+        grid-column: 17/21;
+        grid-row: 1/4;
+        border-radius: 20px;
+      }
+      .box6 {
+        background-color: rgb(248, 161, 237);
+        grid-column: 5/10;
+        grid-row: 4/6;
+        border-radius: 20px;
+      }
+      .box7 {
+        background-color: rgb(248, 161, 161);
+        grid-column: 10/13;
+        grid-row: 4/8;
+        border-radius: 20px;
+      }
+      .box8 {
+        background-color: rgb(161, 215, 248);
+        grid-column: 10/13;
+        grid-row: 4/8;
+        border-radius: 20px;
+      }
+      .box9 {
+        background-color: rgb(248, 161, 161);
+        grid-column: 17/21;
+        grid-row: 4/6;
+        border-radius: 20px;
+      }
+      .box10 {
+        background-color: rgb(162, 248, 161);
+        grid-column: 13/17;
+        grid-row: 6/8;
+        border-radius: 20px;
+      }
+      .box11 {
+        background-color: rgb(242, 248, 161);
+        grid-column: 5/10;
+        grid-row: 6/10;
+        border-radius: 20px;
+      }
+      .box12 {
+        background-color: rgb(248, 216, 161);
+        grid-column: 1/5;
+        grid-row: 8/10;
+        border-radius: 20px;
+      }
+      .box13 {
+        background-color: rgb(161, 207, 248);
+        grid-column: 10/17;
+        grid-row: 8/10;
+        border-radius: 20px;
+      }
+      .box14 {
+        background-color: rgb(161, 207, 248);
+        grid-column: 1/8;
+        grid-row: 10/14;
+        border-radius: 20px;
+      }
+      .box15 {
+        background-color: rgb(187, 161, 248);
+        grid-column: 8/11;
+        grid-row: 10/14;
+        border-radius: 20px;
+      }
+      .box16 {
+        background-color: rgb(248, 161, 222);
+        grid-column: 11/17;
+        grid-row: 10/14;
+        border-radius: 20px;
+      }
+      .box17 {
+        background-color: rgb(161, 248, 209);
+        grid-column: 17/21;
+        grid-row: 6/10;
+        border-radius: 20px;
+      }
+      .box18 {
+        background-color: rgb(161, 248, 209);
+        grid-column: 17/21;
+        grid-row: 10/12;
+        border-radius: 20px;
+      }
+      .box19 {
+        background-color: rgb(245, 248, 161);
+        grid-column: 17/21;
+        grid-row: 12/18;
+        border-radius: 20px;
+      }
+      .box20 {
+        background-color: rgb(245, 248, 161);
+        grid-column: 1/10;
+        grid-row: 14/18;
+        border-radius: 20px;
+      }
+      .box21 {
+        background-color: rgb(248, 203, 161);
+        grid-column: 10/13;
+        grid-row: 14/18;
+        border-radius: 20px;
+      }
+      .box22 {
+        background-color: rgb(180, 248, 161);
+        grid-column: 13/17;
+        grid-row: 14/18;
+        border-radius: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="left">
+      <img style="width: 30px; height: 30px" src="pinterest.png" alt="" />
+      <img style="width: 30px; height: 30px" src="second.png" alt="" />
+      <img style="width: 30px; height: 30px" src="third.png" alt="" />
+      <img style="width: 30px; height: 30px" src="bell.png" alt="" />
+      <img style="width: 30px; height: 30px" src="fourth.png" alt="" />
+      <img
+        style="width: 30px; height: 30px; margin-top: 410px"
+        src="settings.png"
+        alt=""
+      />
+    </div>
+    <div class="search">
+      <fieldset
+        style="
+          width: 85%;
+          margin-left: 90px;
+          background-color: rgb(243, 242, 242);
+          border: none;
+          border-radius: 13px;
+          height: 30px;
+          padding: 10px;
+        "
+      >
+        <img style="width: 30px; height: 30px" src="search.png" alt="" />
+        <input
+          style="
+            background-color: rgb(243, 242, 242);
+            border: none;
+            font-size: 18px;
+          "
+          type="text"
+          id="card"
+          placeholder="Search"
+        />
+      </fieldset>
+    </div>
+    <div class="profile">
+      <img
+        style="width: 40px; height: 40px; border-radius: 50%"
+        src="catfire.jpeg"
+        alt=""
+      />
+      <img style="width: 30px; height: 30px" src="down-arrow.png" alt="" />
+    </div>
+    <div class="container">
+      <div class="box1">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="figma.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box2">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="h&m.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box3">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="tufli.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box4">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="lips.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box5">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="go.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box6">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="Daisy Crown.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box7">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="Mofusand Cats.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box8">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="croissant.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box9">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="coffees.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box10">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="coffee.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box11">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="heart.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box12">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="ielts.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box13">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="ielts.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box14">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="keyboard.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box15">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="nature.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box16">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="wallpaper.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box17">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="newyork.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box18">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="book.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box19">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="books.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box20">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="art.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box21">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="catfire.jpeg"
+          alt=""
+        />
+      </div>
+      <div class="box22">
+        <img
+          style="
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+          "
+          src="fotos astetics.jpeg"
+          alt=""
+        />
+      </div>
+    </div>
+  </body>
+</html>
